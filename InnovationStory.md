@@ -51,6 +51,8 @@ My deduction of the issue is that people do share harmful content on Google's se
 
 If the matter can't be fixed by regular reporting processes I guess there isn't a resolution other than relaying the data from cloud services via the server itself. We still have the benefit of considering the server ephemeral and storing persistent data elsewhere.
 
+**_Edit:_** there was a kind of solution after all. Please, see: [HostingImages](HostingImages).
+
 ### Content Security Policy
 
 This is not a new thing. If you want to look good on security scanners, you need to pay attention to the configuration of your http service. It is a good practise to allow XSS to only those sites that you actually work with and trust on. This doesn't really play well along with cloud services.
