@@ -26,6 +26,6 @@ As long as you have an account on the Letsencrypt infrastructure and a server yo
 
 ## Complete package
 
-With Letsencrypt certificate, Google Load Balancer in front of the Google Cloud Storage bucket and the bucket itself hosting the image files, we have a complete workaround for the Facebook not accepting Google Cloud endpoints for image hosting.
+With Letsencrypt certificate, Google Load Balancer in front of the Google Cloud Storage bucket and the bucket itself hosting the image files, we have a complete workaround for Facebook not accepting Google Cloud endpoints for image hosting.
 
 As long as we have applied Facebook's [Open Graph Markup](https://developers.facebook.com/docs/sharing/webmasters#markup) on our pages, Facebook now behaves friendly and renders nice preview of the page for users in social media.
