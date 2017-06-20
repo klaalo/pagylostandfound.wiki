@@ -1,1 +1,1 @@
-* InnovationStory
+* [InnovationStory]
