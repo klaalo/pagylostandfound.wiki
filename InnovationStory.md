@@ -83,8 +83,8 @@ This was a project for literally rainy days. Now the summer has reached us again
 
 * ~~Facebook Share-button~~
 * ~~Like-button~~
-* Show item type in the list on the front page
-* Show item date in the list on the front page
+* ~~Show item type in the list on the front page~~
+* ~~Show item date in the list on the front page~~
 * Remove hardcoded elements from the templates and source code
 * Make final fields final
 * Write unit tests
@@ -107,7 +107,7 @@ This was a project for literally rainy days. Now the summer has reached us again
    * E.g. make of a found item
    * Additional characteristics of an item
 * Convert these FREs to issues on the project repository
-* Convert this prosaic story to a wiki page and write more compact readme
+* ~~Convert this prosaic story to a wiki page and write more compact readme~~
 
 ## Other ideas for services
 
