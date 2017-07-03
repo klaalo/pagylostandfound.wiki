@@ -29,3 +29,9 @@ As long as you have an account on the Letsencrypt infrastructure and a server yo
 With Letsencrypt certificate, Google Load Balancer in front of the Google Cloud Storage bucket and the bucket itself hosting the image files, we have a complete workaround for Facebook not accepting Google Cloud endpoints for image hosting.
 
 As long as we have applied Facebook's [Open Graph Markup](https://developers.facebook.com/docs/sharing/webmasters#markup) on our pages, Facebook now behaves friendly and renders nice preview of the page for users in social media.
+
+## Costly load balancer
+
+After running the package for few weeks it becomes apparent that GCP Load Balancer is not cheap. An hour for first 5 forwarding rules costs 25 cents. This makes 18 $ for a complete month in total. Still it is a reasonable cost for a service that you will need to run your endpoints fault tolerant. But for a demonstration project that should run near zero costs, it is a bit high.
+
+As noted before, GCP Storage Bucket does have HTTPS endpoint. The objects in the bucket can be served using fixed URL: `https://storage.googleapis.com/{bucket-name}`. As it turns out, Facebook seems to consider this URL more friendly and doesn't block it. So by using bucket´s own sharing feature and fixed URL, you get very affordable option to share static images. As a side effect, you don't have to maintain the certificate for the endpoint separately.
